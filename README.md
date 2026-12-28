@@ -6,7 +6,7 @@
 
 ###
 
-<h2 align="left">Full Stack Developer</h2>
+<h2 align="left">Growth Marketer</h2>
 
 ###
 
